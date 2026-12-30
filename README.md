@@ -2,17 +2,19 @@
 
 **Shared 3D movement review for people and agents, powered by WebMCP.**
 
-[Live application](https://pitchlab-webmcp-rv45k2kgyq-uc.a.run.app) ·
 [2:47 demo video](https://www.youtube.com/watch?v=GgpMeqoZfM4) ·
+[Run it locally](#quick-start-review-the-included-sessions) ·
 [Development and inference guide](DEVELOPMENT.md) ·
 [Attribution and licenses](ATTRIBUTION.md)
 
-For the judge review, open the live application in **ChatGPT’s in-app browser**. **Quick-start
-prompts** is visible below the header: “Show me the elbow angle when the front foot lands.” Select
-**2 more prompts** for a human foot-contact correction and a shared frame-linked note. These are
-examples, not a prescribed script—use your own words and questions.
+> **The hosted demo is deactivated.** Watch the video above, or run the included sessions locally
+> without a GPU or login. For access to a hosted version, or to discuss the project, email
+> [ajishpradeep@gmail.com](mailto:ajishpradeep@gmail.com?subject=Biomech%20Emcee).
+
 The demo was recorded in ChatGPT’s in-app browser; native tools were also verified in
-Chrome for Testing 154. No app login or local setup is required for the included sessions.
+Chrome for Testing 154. In the running app, **Quick-start prompts** below the header suggests
+questions to try, such as “Show me the elbow angle when the front foot lands.” These are examples,
+so use your own words and questions.
 
 Biomech Emcee is a WebMCP-native movement-evidence workspace where a person and an AI agent inspect
 and operate the same live biomechanics session. Baseball pitching is the implemented reference
@@ -78,7 +80,7 @@ licensed source video
          human and agent operate one evidence surface
 ```
 
-Heavy reconstruction is offline. The deployed application is a static Vite build served by nginx;
+Heavy reconstruction is offline. The application is a static Vite build that nginx can serve;
 it loads the committed sessions and performs the review analysis in the browser.
 
 ## Included data
